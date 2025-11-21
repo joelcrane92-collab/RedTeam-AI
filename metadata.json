@@ -1,0 +1,5 @@
+{
+  "name": "RedTeam AI",
+  "description": "A critical feedback platform that analyzes presentation audio or slide decks to provide transcripts, impact sentiment tracking, and ruthless red team vulnerability analysis.",
+  "requestFramePermissions": []
+}
